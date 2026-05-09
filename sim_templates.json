@@ -1,0 +1,412 @@
+[
+  {
+    "workflow_name": "Self-populating CRM",
+    "category": "General",
+    "inferred_purpose": "Parses incoming communications and events to automatically generate and update database records."
+  },
+  {
+    "workflow_name": "Meeting prep agent",
+    "category": "General",
+    "inferred_purpose": "Aggregates participant data and historical context into a briefing document prior to scheduled calls."
+  },
+  {
+    "workflow_name": "Resolve todo list",
+    "category": "General",
+    "inferred_purpose": "Executes defined automated actions sequentially based on a natural language task list."
+  },
+  {
+    "workflow_name": "Research assistant",
+    "category": "General",
+    "inferred_purpose": "Scrapes web sources and internal documents to synthesize answers to specific user queries."
+  },
+  {
+    "workflow_name": "Auto-reply agent",
+    "category": "General",
+    "inferred_purpose": "Classifies inbound messages and drafts context-aware responses."
+  },
+  {
+    "workflow_name": "Expense tracker",
+    "category": "General",
+    "inferred_purpose": "Extracts entities like vendors, amounts, and dates from receipts to update a financial ledger."
+  },
+  {
+    "workflow_name": "RFP and proposal drafter",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Generates structured proposal documents by retrieving relevant technical specs and company data."
+  },
+  {
+    "workflow_name": "Competitive battle cards",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Compiles competitor feature matrices and pricing data into actionable sales reference sheets."
+  },
+  {
+    "workflow_name": "QBR prep agent",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Aggregates account health and usage metrics for quarterly business reviews."
+  },
+  {
+    "workflow_name": "New hire onboarding automation",
+    "category": "Human Resources",
+    "inferred_purpose": "Provisions accounts and sends welcome materials to new employees."
+  },
+  {
+    "workflow_name": "Candidate screening assistant",
+    "category": "Human Resources",
+    "inferred_purpose": "Scores inbound resumes against structured job requirements."
+  },
+  {
+    "workflow_name": "Recruiting pipeline automator",
+    "category": "Human Resources",
+    "inferred_purpose": "Triggers candidate communications and status updates as they move through interview stages."
+  },
+  {
+    "workflow_name": "Infrastructure health report",
+    "category": "Engineering",
+    "inferred_purpose": "Summarizes system logs and uptime metrics into a natural language digest."
+  },
+  {
+    "workflow_name": "Airtable data sync",
+    "category": "Operations",
+    "inferred_purpose": "Maps and pushes data payloads between disparate applications and Airtable bases."
+  },
+  {
+    "workflow_name": "Multi-source knowledge hub",
+    "category": "Productivity",
+    "inferred_purpose": "Indexes files across various platforms to enable unified semantic search."
+  },
+  {
+    "workflow_name": "Customer 360 view",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Compiles support tickets, usage data, and sales interactions into a single account profile."
+  },
+  {
+    "workflow_name": "Data cleanup agent",
+    "category": "Operations",
+    "inferred_purpose": "Identifies duplicates, standardizes formatting, and imputes missing values in datasets."
+  },
+  {
+    "workflow_name": "Training material generator",
+    "category": "Operations",
+    "inferred_purpose": "Converts technical documentation into structured onboarding modules and quizzes."
+  },
+  {
+    "workflow_name": "SOP generator",
+    "category": "Operations",
+    "inferred_purpose": "Transcribes recorded workflows or raw notes into step-by-step procedural documents."
+  },
+  {
+    "workflow_name": "Invoice processor",
+    "category": "Operations",
+    "inferred_purpose": "Extracts line items and totals from invoices for automated accounting entry."
+  },
+  {
+    "workflow_name": "Contract analyzer",
+    "category": "Operations",
+    "inferred_purpose": "Extracts key terms, obligations, and risk flags from legal agreements."
+  },
+  {
+    "workflow_name": "Competitive intel monitor",
+    "category": "Operations",
+    "inferred_purpose": "Monitors competitor websites and news feeds to alert on product updates or structural changes."
+  },
+  {
+    "workflow_name": "Revenue operations dashboard",
+    "category": "Operations",
+    "inferred_purpose": "Aggregates pipeline data and payment streams into a unified metrics view."
+  },
+  {
+    "workflow_name": "E-commerce order monitor",
+    "category": "Operations",
+    "inferred_purpose": "Tracks transaction statuses and flags anomalies in purchasing patterns."
+  },
+  {
+    "workflow_name": "Compliance document checker",
+    "category": "Operations",
+    "inferred_purpose": "Scans documents for regulatory compliance and missing clauses."
+  },
+  {
+    "workflow_name": "Email triage assistant",
+    "category": "Productivity",
+    "inferred_purpose": "Applies labels and routing rules to inbound emails based on semantic content."
+  },
+  {
+    "workflow_name": "Meeting notes to action items",
+    "category": "Productivity",
+    "inferred_purpose": "Processes raw meeting transcripts to assign tasks and due dates to specific participants."
+  },
+  {
+    "workflow_name": "Weekly metrics report",
+    "category": "Operations",
+    "inferred_purpose": "Queries databases for KPI changes and generates an automated analytical report."
+  },
+  {
+    "workflow_name": "Product analytics digest",
+    "category": "Productivity",
+    "inferred_purpose": "Tracks user engagement metrics and surfaces significant deviations."
+  },
+  {
+    "workflow_name": "Scheduling follow-up automator",
+    "category": "Operations",
+    "inferred_purpose": "Detects missed or pending meetings and dispatches automated re-engagement emails."
+  },
+  {
+    "workflow_name": "SMS appointment reminders",
+    "category": "Operations",
+    "inferred_purpose": "Triggers text message notifications based on upcoming calendar event timestamps."
+  },
+  {
+    "workflow_name": "Microsoft Teams daily brief",
+    "category": "Productivity",
+    "inferred_purpose": "Pulls daily priorities and metrics to post a structured update in a designated channel."
+  },
+  {
+    "workflow_name": "Google Drive knowledge search",
+    "category": "Productivity",
+    "inferred_purpose": "Indexes and retrieves content from documents, spreadsheets, and slides."
+  },
+  {
+    "workflow_name": "Document summarizer",
+    "category": "Productivity",
+    "inferred_purpose": "Condenses lengthy text files into concise abstracts with key bullet points."
+  },
+  {
+    "workflow_name": "Bulk data classifier",
+    "category": "Operations",
+    "inferred_purpose": "Applies taxonomy tags to large batches of unorganized records."
+  },
+  {
+    "workflow_name": "Automated narrative report",
+    "category": "Productivity",
+    "inferred_purpose": "Transforms raw numerical data tables into readable, analytical paragraphs."
+  },
+  {
+    "workflow_name": "Investor update writer",
+    "category": "Operations",
+    "inferred_purpose": "Compiles financial metrics and product milestones into a standardized stakeholder update."
+  },
+  {
+    "workflow_name": "Email digest curator",
+    "category": "Productivity",
+    "inferred_purpose": "Summarizes high-priority inbox threads into a single readable update."
+  },
+  {
+    "workflow_name": "Knowledge extractor",
+    "category": "Productivity",
+    "inferred_purpose": "Pulls named entities, relationships, and key claims from unstructured text."
+  },
+  {
+    "workflow_name": "Weekly team digest",
+    "category": "Productivity",
+    "inferred_purpose": "Aggregates individual status updates and commit logs into a team-wide summary."
+  },
+  {
+    "workflow_name": "Daily standup summary",
+    "category": "Productivity",
+    "inferred_purpose": "Parses chat logs or meeting transcripts to list blockers and completed tasks."
+  },
+  {
+    "workflow_name": "SEO content brief generator",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Analyzes search volume and competitor pages to output structural requirements for new articles."
+  },
+  {
+    "workflow_name": "Newsletter curator",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Aggregates top performing company content and industry news into an email format."
+  },
+  {
+    "workflow_name": "LinkedIn content engine",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Drafts professional updates based on recent company achievements or industry trends."
+  },
+  {
+    "workflow_name": "Blog auto-publisher",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Takes finalized markdown files and pushes them to a CMS via API."
+  },
+  {
+    "workflow_name": "Personal knowledge assistant",
+    "category": "Productivity",
+    "inferred_purpose": "Retrieves specific facts or documents from a user's private data store via conversational queries."
+  },
+  {
+    "workflow_name": "Slack knowledge search",
+    "category": "Productivity",
+    "inferred_purpose": "Executes semantic searches across chat history to find decisions and context."
+  },
+  {
+    "workflow_name": "Notion knowledge search",
+    "category": "Productivity",
+    "inferred_purpose": "Queries Notion workspaces to retrieve specific wiki entries or project statuses."
+  },
+  {
+    "workflow_name": "Sprint report generator",
+    "category": "Engineering",
+    "inferred_purpose": "Calculates velocity and identifies bottleneck tickets from project management tools."
+  },
+  {
+    "workflow_name": "Knowledge base sync",
+    "category": "Engineering",
+    "inferred_purpose": "Ensures parity between internal wikis and external customer-facing help centers."
+  },
+  {
+    "workflow_name": "Long-form content writer",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Expands outlines and briefs into full articles or whitepapers."
+  },
+  {
+    "workflow_name": "Case study generator",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Transforms client interview transcripts and outcome metrics into success stories."
+  },
+  {
+    "workflow_name": "Social media content calendar",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Generates a schedule of drafted posts mapped to upcoming events and themes."
+  },
+  {
+    "workflow_name": "Multi-language content translator",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Localizes marketing copy into target languages while preserving brand tone."
+  },
+  {
+    "workflow_name": "Content repurposer",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Converts long-form assets like videos or blogs into short-form social posts."
+  },
+  {
+    "workflow_name": "Social mention tracker",
+    "category": "Marketing & Content",
+    "inferred_purpose": "Monitors platforms for brand keywords and assesses sentiment."
+  },
+  {
+    "workflow_name": "Feature spec writer",
+    "category": "Engineering",
+    "inferred_purpose": "Converts product requirements into detailed engineering tasks and acceptance criteria."
+  },
+  {
+    "workflow_name": "Jira knowledge search",
+    "category": "Engineering",
+    "inferred_purpose": "Finds specific issues, epics, or blockers based on natural language descriptions."
+  },
+  {
+    "workflow_name": "Linear knowledge search",
+    "category": "Engineering",
+    "inferred_purpose": "Retrieves project context and task states from Linear workspaces."
+  },
+  {
+    "workflow_name": "Bug triage agent",
+    "category": "Engineering",
+    "inferred_purpose": "Categorizes, assigns priority, and routes incoming defect reports to the appropriate team."
+  },
+  {
+    "workflow_name": "PR review assistant",
+    "category": "Engineering",
+    "inferred_purpose": "Analyzes pull request diffs for style violations, bugs, and missing test coverage."
+  },
+  {
+    "workflow_name": "Changelog generator",
+    "category": "Engineering",
+    "inferred_purpose": "Aggregates commit messages and PR titles into a formatted release note."
+  },
+  {
+    "workflow_name": "Incident postmortem writer",
+    "category": "Engineering",
+    "inferred_purpose": "Compiles alerts, Slack logs, and resolution steps into a structured retrospective document."
+  },
+  {
+    "workflow_name": "Documentation auto-updater",
+    "category": "Engineering",
+    "inferred_purpose": "Scans codebase changes to dynamically rewrite API references and readmes."
+  },
+  {
+    "workflow_name": "Incident response coordinator",
+    "category": "Engineering",
+    "inferred_purpose": "Pages on-call engineers and spins up dedicated war room channels upon trigger."
+  },
+  {
+    "workflow_name": "Customer support bot",
+    "category": "Support",
+    "inferred_purpose": "Handles tier-1 user queries by referencing existing help documentation."
+  },
+  {
+    "workflow_name": "Slack Q&A bot",
+    "category": "Support",
+    "inferred_purpose": "Monitors channels to automatically answer repetitive internal questions."
+  },
+  {
+    "workflow_name": "Customer feedback analyzer",
+    "category": "Support",
+    "inferred_purpose": "Extracts feature requests and pain points from qualitative user reviews."
+  },
+  {
+    "workflow_name": "Churn risk detector",
+    "category": "Support",
+    "inferred_purpose": "Flags accounts exhibiting decreased usage patterns or negative sentiment."
+  },
+  {
+    "workflow_name": "Discord community manager",
+    "category": "Support",
+    "inferred_purpose": "Moderates discussions, answers FAQs, and welcomes new members in Discord."
+  },
+  {
+    "workflow_name": "Survey response analyzer",
+    "category": "Support",
+    "inferred_purpose": "Calculates NPS and categorizes open-text responses from user surveys."
+  },
+  {
+    "workflow_name": "Email knowledge search",
+    "category": "Support",
+    "inferred_purpose": "Bypasses standard keyword search to find contextually relevant email threads."
+  },
+  {
+    "workflow_name": "Support ticket knowledge search",
+    "category": "Support",
+    "inferred_purpose": "Retrieves historical resolutions to inform responses to new, similar tickets."
+  },
+  {
+    "workflow_name": "CRM knowledge search",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Retrieves account history and relationship data from the CRM."
+  },
+  {
+    "workflow_name": "HubSpot deal search",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Finds specific deals and their current stages within HubSpot."
+  },
+  {
+    "workflow_name": "Lead enrichment pipeline",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Appends missing contact and company data to new inbound leads."
+  },
+  {
+    "workflow_name": "Prospect researcher",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Gathers background information on target accounts and stakeholders."
+  },
+  {
+    "workflow_name": "Outbound sequence builder",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Drafts personalized multi-step email cadences for outbound sales."
+  },
+  {
+    "workflow_name": "Deal pipeline tracker",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Monitors CRM stages and flags stalled or high-value opportunities."
+  },
+  {
+    "workflow_name": "Win/loss analyzer",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Extracts reasons for closed-won and closed-lost deals from call transcripts and notes."
+  },
+  {
+    "workflow_name": "Sales call analyzer",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Evaluates sales call transcripts for objection handling and competitor mentions."
+  },
+  {
+    "workflow_name": "Webflow lead capture pipeline",
+    "category": "Sales & CRM",
+    "inferred_purpose": "Routes form submissions from Webflow directly into downstream marketing tools."
+  }
+]

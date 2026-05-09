@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "Asendia AI clones your best recruiters into AI agents that match, screen, and submit candidates 10x faster.",
+  "pitched_capabilities": ["Agent block", "Mothership", "Sim Tables", "Knowledge Base Connectors"],
+  "candidate_slugs_referenced": ["docs-sim-ai-blocks-agent", "blog-mothership", "docs-sim-ai-root", "docs-sim-ai-mothership-research"],
+  "pitch_subject": "Transform your recruitment with Sim's agent infrastructure",
+  "pitch_body": "Since you're focused on cloning recruiters into AI agents that operate '10x faster', Sim offers a robust Agent block to scale your AI functionalities seamlessly. Use Mothership for orchestrating complex workflows, while Knowledge Base Connectors can enhance your agents' decision-making. With Sim Tables, you can efficiently manage candidate data and streamline operations further. Want to see how this could integrate into your current stack?",
+  "rationale_for_us": "Their build directly aligns with Sim’s capabilities to enhance recruitment automation and efficiency."
+}

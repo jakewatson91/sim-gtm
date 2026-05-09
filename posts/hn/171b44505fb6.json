@@ -1,0 +1,12 @@
+{
+  "channel": "hn",
+  "post_id": "171b44505fb6",
+  "url": "https://news.ycombinator.com/item?id=48063062",
+  "title": "Show HN: I made a tool to search your video footage and it's on GitHub",
+  "text": "I make YouTube videos (~80 so far, most around an hour). Plus, I have 6TB + of personal videos and unpublished.\nI tried the Google Video Intelligence API. Got a $400 bill for 4 videos (5 minutes average, 4k videos) of analysis (doesn&#x27;t include video transcription), and I used my GCP startup credits to cover the bill.I decided to build my own tool that needs to have 3 important things: can transcribe videos, analyse video frames, and everything needs to be done locally.I don&#x27;t wanna deal with storing my videos in the cloud because of two concerns: privacy and storage cost.I&#x27;ve been working for the last couple of months. I have a source available version that can be used for free (personal and commercial use with companies that have fewer than 5 people). Available here (https:&#x2F;&#x2F;github.com&#x2F;IliasHad&#x2F;edit-mind), and the project has 1.3k Github starsNow, I&#x27;m building a desktop app with direct NLE integration (Final Cut Pro, DaVinci Resolve, and Adobe Premiere Pro). This includes an editing agent that understands your footage and your editing style. (https:&#x2F;&#x2F;edit-mind.com)Demo Video: https:&#x2F;&#x2F;youtu.be&#x2F;jcctyfVg_34",
+  "posted_at": "2026-05-08T13:45:32+00:00",
+  "author_handle": "iliashad",
+  "author_name": "",
+  "author_company": "",
+  "source_query": "hn:iliashad"
+}

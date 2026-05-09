@@ -1,0 +1,11 @@
+{
+  "lead_id": "keith_rabkin",
+  "lead_name": "Keith Rabkin",
+  "model": "gpt-4o",
+  "elapsed_seconds": 17.4,
+  "input_tokens": 6845,
+  "output_tokens": 545,
+  "n_candidates_fed": 12,
+  "n_posts_fed": 6,
+  "experiment_prompt_composition_arm": "anchor_only"
+}

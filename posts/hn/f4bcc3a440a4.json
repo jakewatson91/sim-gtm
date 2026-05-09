@@ -1,0 +1,12 @@
+{
+  "channel": "hn",
+  "post_id": "f4bcc3a440a4",
+  "url": "https://news.ycombinator.com/item?id=48060269",
+  "title": "Ask HN: Who wants to be hired? (May 2026)",
+  "text": "Location: Portland, ORRemote: Remote&#x2F;Hybrid&#x2F;On-SiteWilling to relocate: California, Washington, Canada, EU, or UK (no visa required)Languages: Python, Rust, TypeScript, JavaScript, HTML&#x2F;CSS, SQLTechnologies: PyTorch, JAX, Tensorflow, CUDA, LangChain, LangGraph, NumPy, SciPy, Polars, Pandas, Numba, Cirq, QISkit, Pennylane, Node.js, Deno, Express, Hono, PostgreSQL, PL&#x2F;pgSQL, Redis, AWS, Azure, Docker, CI&#x2F;CD \u2014 plus whatever you throw at me; I learn fast.Resume: https:&#x2F;&#x2F;drive.google.com&#x2F;file&#x2F;d&#x2F;1kdtM2vPpLmTu3HI51Guetj82CPe...LinkedIn: https:&#x2F;&#x2F;linkedin.com&#x2F;in&#x2F;benjamin-cordier-phdBackground: Staff-level full-stack engineer (13 YoE), both product and research. PhD in quantum computing&#x2F;machine learning, applications in computational biology. MS in bioinformatics, applications to cancer genomics. I\u2019m also the founding engineer behind June Dating (0-to-1). Our founding team bootstrapped the company to profitability, we\u2019re currently on a product development hiatus. For my day job, I work in Rust and am building a data watermarking system for a flagship NIH consortium centered on ethical AI and FAIR data, currently around 160M files watermarked (1.9PB of data).Open to: Founding engineer, staff&#x2F;senior-staff engineer, and engineering manager roles. Industry&#x2F;domain agnostic. I do especially well in high ownership and high impact roles.",
+  "posted_at": "2026-05-08T08:25:26+00:00",
+  "author_handle": "bnjemian",
+  "author_name": "",
+  "author_company": "",
+  "source_query": "hn:bnjemian"
+}

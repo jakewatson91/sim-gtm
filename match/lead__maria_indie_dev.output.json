@@ -1,0 +1,9 @@
+{
+  "confidence": "medium",
+  "quoted_signal": "After 14 months solo dev, my cozy farming game finally launched on Steam.",
+  "pitched_capabilities": ["Mothership", "Scheduled Tasks", "Knowledge Base Connectors"],
+  "candidate_slugs_referenced": ["docs-sim-ai-mothership", "docs-sim-ai-mothership-tasks", "docs-sim-ai-knowledgebase-connectors"],
+  "pitch_subject": "Streamline your game post-launch with ease",
+  "pitch_body": "You've launched your 'cozy farming game' after 14 months, and now it's time to enhance post-launch efficiency. Using Sim’s Mothership, you can orchestrate bug tracking and art creation seamlessly. Scheduled Tasks can keep your marketing efforts on track, while Knowledge Base Connectors streamline updates and communication. Let's explore how Sim can empower your solo dev journey further.",
+  "rationale_for_us": "Maria's current needs match Sim's orchestration and task capabilities, positioning us well for her post-launch efforts."
+}

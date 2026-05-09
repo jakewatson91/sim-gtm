@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "We have reduced ramp from 10 to 4 weeks for SDRs!",
+  "pitched_capabilities": ["Agent block", "Mothership", "Scheduled Tasks"],
+  "candidate_slugs_referenced": ["docs-sim-ai-blocks-agent", "docs-sim-ai-mothership-tasks", "blog-mothership"],
+  "pitch_subject": "Streamline ramp-up times for your SDRs",
+  "pitch_body": "You’ve cut SDR ramp time from '10 to 4 weeks'; Sim can accelerate that even further. With our Agent block, you can automate training sessions and feedback through external integrations. Mothership can manage knowledge resources, while Scheduled Tasks will ensure regular check-ins and updates. Let’s simplify your workflow management so your AI-enabled SDRs can hit the ground running.",
+  "rationale_for_us": "Their focus on AI and efficiency aligns perfectly with Sim’s capabilities to manage and optimize SDR training workflows."
+}

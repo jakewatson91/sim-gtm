@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "We just changed how we collect feedback to build better products at PandaDoc.",
+  "pitched_capabilities": ["Mothership", "Sim Tables", "Human in the Loop block", "Scheduled Tasks"],
+  "candidate_slugs_referenced": ["docs-sim-ai-mothership", "docs-sim-ai-mothership-tables", "docs-sim-ai-mothership-tasks"],
+  "pitch_subject": "Streamlining feedback for faster product improvements",
+  "pitch_body": "With your focus on improving feedback processes at PandaDoc, consider how Sim can accelerate that. Using Mothership, you can automate the gathering and synthesis of feedback, while Sim Tables provide structured storage for insights. Plus, Scheduled Tasks can ensure regular follow-ups, integrating seamlessly with your ChatGPT enabled workflows. Ready to explore how Sim can amplify your new capabilities?",
+  "rationale_for_us": "PandaDoc is integrating AI for efficiency; Sim’s features align perfectly with their needs surrounding feedback and workflow automation."
+}

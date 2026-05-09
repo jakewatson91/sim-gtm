@@ -1,0 +1,9 @@
+{
+  "confidence": "medium",
+  "quoted_signal": "After 14 months solo dev, my cozy farming game finally launched on Steam.",
+  "pitched_capabilities": ["Mothership", "Scheduled Tasks", "Sim Tables"],
+  "candidate_slugs_referenced": ["docs-sim-ai-mothership", "docs-sim-ai-mothership-tasks", "docs-sim-ai-mothership-files"],
+  "pitch_subject": "Streamline your cozy game development",
+  "pitch_body": "You've spent 14 months solo developing your cozy farming game for Steam. Imagine coordinating your team and contractors with Sim's Mothership for seamless task management, using Scheduled Tasks for updates, and pulling insights into Sim Tables to track player engagement and feedback—scaling your indie studio's capabilities without compromising your vision. Interested in a quick overview of how it fits into your workflow?",
+  "rationale_for_us": "Pixelforge's focus on iterative development indicates a need for efficiency, and these features directly support their project expansion."
+}

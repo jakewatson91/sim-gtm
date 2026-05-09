@@ -1,0 +1,12 @@
+{
+  "channel": "hn",
+  "post_id": "178690cc54b0",
+  "url": "https://ezscreenshots.com",
+  "title": "Show HN: I built a dead simple App Store screenshot maker",
+  "text": "i actually built this as an internal tool for my own iOS app.I googled &quot;App store screenshot maker&quot; and the websites i found were super clunky and complicated. 50+ buttons, confusing UX, need to sign up.so i just built out my own one. it\u2019s plain HTML+CSS+JS - no bloat. html2canvas handles exporting. Cloudflare KV + workers handle caching and backend ops.",
+  "posted_at": "2026-05-08T09:22:29+00:00",
+  "author_handle": "abrowniejr",
+  "author_name": "",
+  "author_company": "",
+  "source_query": "hn:abrowniejr"
+}

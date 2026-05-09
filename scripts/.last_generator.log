@@ -1,0 +1,31 @@
+[start] beacon_health
+[start] caretta
+[start] claimglide
+[start] general_legal
+[ABORT] Beacon Health: ICP exclusion: Beacon Health operates inside EHR-adjacent primary-care workflows likely involving PHI, and §3 excludes healthcare-with-PHI prospects despite adequate signal density.
+[start] o11
+[ABORT] ClaimGlide: Abort: despite two press items, the prospect has no jobs, no founder quotes, no traction or named integrations, and the best workflow idea is below the 6.0 signal-strength floor because the use case is healthcare/PHI-heavy and would feel generic or unsafe without stronger operational signals.
+[start] perfectly
+[FIRE]  Caretta: Built you a Sim workflow that turns Caretta’s sales-call/docs/customer-story signals into …  (4 caps)
+[start] ressl_ai
+[FIRE]  Perfectly: I built Perfectly a Sim workflow that turns each startup hiring signal into a Paul/Parker-…  (4 caps)
+[start] wayco
+[FIRE]  o11: I built a Sim workflow that turns o11's Office/Workspace launch interest into a persistent…  (5 caps)
+[FIRE]  General Legal: Ryan — saw General Legal is hiring to “Build proprietary AI workflows for contract draftin…  (5 caps)
+[ABORT] Wayco: Aborting under R10: despite one concrete engineering JD, the prospect has no press/social corroboration and the best Sim artifact idea scores below 6.0 because the use case is HIPAA-adjacent medlegal operations with thin public GTM signal.
+[FIRE]  Ressl AI: I saw Ressl is "hitting the road this week and next, doing door to door sales and Collison…  (4 caps)
+
+=== summary ===
+  → artifacts/beacon_health-20260507T210019Z.aborted.json
+  → artifacts/caretta-20260507T210019Z.json
+  → artifacts/claimglide-20260507T210019Z.aborted.json
+  → artifacts/general_legal-20260507T210019Z.json
+  → artifacts/o11-20260507T210019Z.json
+  → artifacts/perfectly-20260507T210019Z.json
+  → artifacts/ressl_ai-20260507T210019Z.json
+  → artifacts/wayco-20260507T210019Z.aborted.json
+
+fired:   5
+aborted: 3
+errored: 0
+total:   8  (248.6s, model=gpt-5.5)

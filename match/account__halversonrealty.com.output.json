@@ -1,0 +1,9 @@
+{
+  "confidence": "medium",
+  "quoted_signal": "facilitating real estate transactions (e.g., open houses, updates on market conditions)",
+  "pitched_capabilities": ["Mothership", "Scheduled Tasks", "Knowledge Base Connectors", "Sim's executor"],
+  "candidate_slugs_referenced": ["docs-sim-ai-mothership", "docs-sim-ai-mothership-tasks", "docs-sim-ai-mothership-research"],
+  "pitch_subject": "Streamline your real estate transactions with Sim",
+  "pitch_body": "You're 'facilitating real estate transactions' — Sim’s Mothership can monitor market changes and manage client interactions seamlessly. Coupled with Scheduled Tasks to create reminders for open houses and Knowledge Base Connectors to pull in critical data, your workflow will be more efficient and organized. It’s time to focus on your clients, not on managing the tasks. Shall we discuss this further?",
+  "rationale_for_us": "Halverson Realty needs robust organization and automation for their transactions, making Sim's features a strong fit for their current operations."
+}

@@ -1,0 +1,12 @@
+{
+  "channel": "hn",
+  "post_id": "1c2d040892bc",
+  "url": "https://wpsignal.io/",
+  "title": "Show HN: WordPress WebSocket Relay in Rust with Yjs CRDT Provider for WP 7.0",
+  "text": "WordPress 7.0 ships collaborative block editing via Yjs CRDT. The default transport is HTTP polling. The RTC layer exposes a `sync.providers` filter so you can swap in your own transport, so I built a WebSocket-based Yjs sync provider for it.While building that I realized WebSockets unlock a lot more in WordPress than just RTC. Any `add_action` hook can now push a realtime `CustomEvent` to connected browsers without polling or a custom server.The stack:- Relay server: Rust (Axum&#x2F;Tokio), WebSocket-first with SSE fallback- Event payloads: AES-256-GCM encrypted before leaving WordPress, the relay only ever sees ciphertext- Publish auth: HMAC-SHA256 signed requests- Browser connections: short-lived scoped JWTs (5 min, auto-refresh)- WordPress plugin: open source (GPL-2.0), hosted relay is WPSignalGitHub - https:&#x2F;&#x2F;github.com&#x2F;wpsignal&#x2F;wordsocket&#x2F;A few use cases we&#x27;ve seen: live WooCommerce order updates, breaking news flags, realtime comment counts, and collaborative editing via WP 7.0 RTC. Curious what else people would build with a realtime event bus wired into WordPress action hooks?",
+  "posted_at": "2026-05-08T02:09:34+00:00",
+  "author_handle": "jaredrethman",
+  "author_name": "",
+  "author_company": "",
+  "source_query": "hn:jaredrethman"
+}

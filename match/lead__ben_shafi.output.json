@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "Most AI tools are still built for technical teams. But the biggest opportunity in enterprise AI isn't just helping engineers write code — it's helping the rest of the org actually get work done.",
+  "pitched_capabilities": ["Human in the Loop block", "Knowledge Base Connectors", "Sim's executor", "Mothership"],
+  "candidate_slugs_referenced": ["blog-openai-vs-n8n-vs-sim", "docs-sim-ai-root", "docs-sim-ai-blocks"],
+  "pitch_subject": "Empowering non-technical teams in enterprise AI",
+  "pitch_body": "You're right about the opportunity in enterprise AI — 'helping the rest of the org actually get work done' is where Sim shines. With our Human in the Loop block, Knowledge Base Connectors to seamlessly pull in info from tools, and Mothership for orchestrating workflows, your team can scale enterprise AI beyond tech silos rapidly. Build on Sim's executor for a robust backend while delivering customizable user experiences. Ready to explore?",
+  "rationale_for_us": "Ben's focus is on empowering non-technical users, making Sim's user-friendly yet powerful workflows a perfect match."
+}

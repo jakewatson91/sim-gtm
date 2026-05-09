@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "AI-powered B2B Revenue Data Platform unifying marketing, product, and sales data, bridging PLG and sales led with attribution and AI predictive insights.",
+  "pitched_capabilities": ["Agent block", "Sim Tables", "Mothership", "Human in the Loop block"],
+  "candidate_slugs_referenced": ["docs-sim-ai-blocks-agent", "docs-sim-ai-mothership-tables"],
+  "pitch_subject": "Transforming your Revenue Agents with Sim",
+  "pitch_body": "Your vision of an 'AI-powered B2B Revenue Data Platform' directly aligns with what Sim can accelerate. By using our Agent block to integrate data processing and employing Sim Tables for managing real-time insights, you can automate decision-making processes seamlessly. Plus, with Mothership, agent collaboration can be synchronized dynamically, ensuring a cohesive workflow that boosts sales outcomes significantly. Interested in exploring how quickly you could implement this?",
+  "rationale_for_us": "HockeyStack's focus on enhancing revenue teams matches Sim's strengths in real-time data handling and collaboration."
+}

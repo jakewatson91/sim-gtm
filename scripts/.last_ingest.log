@@ -1,0 +1,20 @@
+[kb] target = c64351ef-ff28-4ef6-85a2-d820141a9066
+[discover] starting…
+[discover] docs=371 blog=7 github=1
+[fetch] 372 non-empty documents
+[kb] 59 existing documents (will skip matches)
+[rate-limit] waiting 22.3s (attempt 1/4)
+[rate-limit] waiting 39.3s (attempt 1/4)
+[rate-limit] waiting 39.7s (attempt 1/4)
+[rate-limit] waiting 33.3s (attempt 1/4)
+[rate-limit] waiting 39.1s (attempt 1/4)
+[rate-limit] waiting 39.8s (attempt 1/4)
+[rate-limit] waiting 36.4s (attempt 1/4)
+[rate-limit] waiting 35.3s (attempt 1/4)
+
+=== summary ===
+discovered: 379
+fetched:    372
+uploaded:   313
+skipped:    59
+failed:     0

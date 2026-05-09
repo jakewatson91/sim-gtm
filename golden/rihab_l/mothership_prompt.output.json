@@ -1,0 +1,11 @@
+{
+  "lead_id": "rihab_l",
+  "lead_name": "Rihab L",
+  "model": "gpt-4o",
+  "elapsed_seconds": 19.9,
+  "input_tokens": 6887,
+  "output_tokens": 709,
+  "n_candidates_fed": 12,
+  "n_posts_fed": 7,
+  "experiment_prompt_composition_arm": "anchor_only"
+}

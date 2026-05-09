@@ -1,0 +1,12 @@
+{
+  "channel": "hn",
+  "post_id": "51c6e56f0f45",
+  "url": "https://undsh.com/",
+  "title": "Show HN: I instructed AI to create tool to clean AI-generated text: undsh.com",
+  "text": "I can&#x27;t say &quot;I created a tool&quot; because obviously I only had an idea, then asked Cursor to implement it and 15 minutes later it was ready ;)Often I found I was manually replacing em dashes with hyphens in AI-generated text before I use them in copy, PR descriptions etc. It still feels like a shame to flare the text &quot;you wrote&quot; was not really human made.To automate these removals, here it is: super tiny online page. I made it for myself, but whoever wants, you can use it as well. I am not going to monetize it or promote more than this post.",
+  "posted_at": "2026-05-08T07:27:42+00:00",
+  "author_handle": "kkarpkkarp",
+  "author_name": "",
+  "author_company": "",
+  "source_query": "hn:kkarpkkarp"
+}

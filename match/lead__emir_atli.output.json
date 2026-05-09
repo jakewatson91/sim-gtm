@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "Revenue Agents to cause you more revenue.",
+  "pitched_capabilities": ["Agent block", "Human in the Loop block", "Mothership", "Sim's executor"],
+  "candidate_slugs_referenced": ["docs-sim-ai-blocks-agent", "docs-sim-ai-mothership-research", "blog-mothership"],
+  "pitch_subject": "Scale your Revenue Agents with Sim's powerful infrastructure",
+  "pitch_body": "Your focus on 'Revenue Agents to cause you more revenue' aligns perfectly with Sim's capabilities. Imagine your agents powered by Sim's Agent blocks for real-time data processing, paired with Mothership for orchestration across diverse data sources. Add Human in the Loop blocks for impactful relationship-building while insights flow effortlessly. With Sim's executor handling the heavy lifting, your team can scale operations with less friction and faster iterations. Ready to explore how?",
+  "rationale_for_us": "HockeyStack's deployment of AI agents directly connects to the core features of Sim that streamline agent performance and scalability."
+}

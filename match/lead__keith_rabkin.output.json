@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "We built customer agents that can act like customers without the biases of employees putting on a customer hat.",
+  "pitched_capabilities": ["Agent block", "Mothership", "Knowledge Base Connectors"],
+  "candidate_slugs_referenced": ["docs-sim-ai-blocks-agent", "docs-sim-ai-mothership", "docs-sim-ai-knowledgebase"],
+  "pitch_subject": "Elevating your customer agents with Sim",
+  "pitch_body": "Your goal of building 'customer agents that can act like customers' aligns perfectly with Sim’s Agent blocks, which can streamline automating interactions. Plus, Mothership can aggregate customer insights across channels while Knowledge Base Connectors turn your documentation into actionable insights. Together, these capabilities mean faster iterations and a more robust user experience. Interested in how this could optimize your processes?",
+  "rationale_for_us": "PandaDoc's focus on AI agents in customer operations maps directly to Sim's capabilities, allowing for efficient automation in document management."
+}

@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "A desktop app for non-technical users that feels like chat, but can actually take action.",
+  "pitched_capabilities": ["Sim's executor", "Mothership", "Knowledge Base Connectors"],
+  "candidate_slugs_referenced": ["blog-openai-vs-n8n-vs-sim", "docs-sim-ai-mothership-knowledge", "docs-sim-ai-knowledgebase-connectors"],
+  "pitch_subject": "Scale your desktop app for non-tech users",
+  "pitch_body": "Your mission to create a 'desktop app for non-technical users that feels like chat' aligns perfectly with Sim's executor capabilities. Using Mothership, you can automatically generate structured documents, while Knowledge Base Connectors ensure seamless integration of diverse AI tools and data models. This setup can scale efficiently across enterprises, giving your users the empowerment they need. Interested in discussing how Sim can amplify OpenWork's offerings?",
+  "rationale_for_us": "The pitch targets OpenWork’s focus on non-technical usability and integration, aligning core functionalities of Sim with their goals."
+}

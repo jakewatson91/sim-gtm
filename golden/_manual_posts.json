@@ -1,0 +1,240 @@
+[
+  {
+    "url": "https://www.linkedin.com/posts/krabkin_pandadoc-chatgpt-app-marketplace-20260507",
+    "posted_at": "2026-05-07T00:00:00Z",
+    "text": "PandaDoc is now live in the ChatGPT App marketplace.\n\nYou can go from an AI-generated contract, proposal, or NDA to a signed PandaDoc document entirely inside ChatGPT with no copy-paste or tab switching.\n\nYou can create a document, add recipients, assign signature fields, send for signature, and track status, all from inside ChatGPT. The PandaDoc editor runs as a native widget right in the conversation so you can view and edit your document without ever opening another tab.\n\nTry it right now: https://lnkd.in/eKqaQ-jC\n\nHere's why I'm excited about this:\nMore customers than ever are starting their workflow in ChatGPT and we want them to have the easiest experience possible. Now they'll be able to create, send, and sign from where they start.\n\nBeing in the marketplace means PandaDoc is right there when you need to turn a draft into a signed agreement. New users can create a free PandaDoc account during the OAuth flow. So it's easier than ever to start with PandaDoc.\n\nHow it works:\nYou prompt ChatGPT to create a document. PandaDoc creates it, auto-places signature fields based on the content, and renders it in an embedded widget right in the conversation. No manual drag-and-drop. Add recipients, send for signature, and the recipient gets the standard PandaDoc signing experience they already know. You can check status and pull up the audit trail with follow-up prompts.\n\nOur team also wants your feedback. Go to ChatGPT, search PandaDoc in Apps, connect your account, and try it.\n\nWhat's coming next: frictionless signup for new users, expanded capabilities, the new PandaDoc editor inside ChatGPT, and PandaDoc as document infrastructure inside OpenAI Workspace Agents.\n\nWe couldn't be more excited to be here!",
+    "channel": "linkedin",
+    "author_handle": "krabkin"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/krabkin_customer-agents-feedback-20260505",
+    "posted_at": "2026-05-05T00:00:00Z",
+    "text": "We just changed how we collect feedback to build better products at PandaDoc.\n\nWe built customer agents that can act like customers without the biases of employees putting on a customer hat. These aren't just the personas you see in a PMM deck, they're agents with names, businesses, daily habits, and strong opinions. We turned them loose on our strategy docs, marketing pages, and product plans.\n\nOnce loose, they leave comments and after we review them it enables us to quickly get the perspective of different customers allowing us to ship better.\n\nA few from last week:\n\nOne agent represents a 40-person services company owner, who has been with PandaDoc for three years. On a section about our \"intelligent workflow engine,\" she wrote: \"I use ChatGPT to write emails sometimes and I have no idea what a workflow engine is.\"\n\nThat one comment made us rewrite how we talk to that segment and explain workflow.\n\nAnother agent is a solo RevOps operator at a 200-person company and it flagged a pricing page update: \"If I have to explain usage-based billing to my CFO, I lose the deal. Just tell me what it costs.\"\n\nSo clarifying to our team!\n\nI've said this for a long time, but most companies are too close to their own product. We spend all day in the building and know every shortcut, nav setting, and quirk of the product. Most of our customers open the product twice a week and want it to work. Our persona agents hold up a mirror to the product without our biases.\n\n\"SMB\" is not a persona. A landscaping company owner in Phoenix with 12 employees and no IT person is a persona. The more specific the agent, the sharper the feedback.\n\nThis does not replace talking to real customers. Nothing does, and nothing will. But it is the fastest way I've found to pressure-test whether what we're writing internally actually lands with the people we're building for.\n\nIf you're building for SMBs, try it. Take your most important strategy doc, build three specific customer agents, let them read it. The comments will sharpen what you ship.\n\nAnyone else running customer agents against their own work? Curious what's working for you.",
+    "channel": "linkedin",
+    "author_handle": "krabkin"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/krabkin_finance-13-agents-20260501a",
+    "posted_at": "2026-05-01T00:00:00Z",
+    "text": "The finance function at most SaaS companies is about to change more than any other part of the org.\n\nAll because of agents. Our finance team is building a fleet of 13 autonomous AI agents that continuously monitor PandaDoc's financial health, surface structured signals, and synthesize intelligence for leadership.\n\nBig words, but this is what that looks like in practice:\n\nEvery morning, before anyone opens their laptop, the agents have already pulled live data from Snowflake, Salesforce, and Jira. They've scanned MRR movement, flagged churn spikes, caught overdue invoices, tracked large bookings, and checked forecast accuracy. Every signal comes with a severity score, a confidence rating, and a named owner.\n\nIf nothing needs a human decision, the system stays quiet. If something does, it tells our team exactly what and why.\n\nThe part I find most interesting is the continuos improvement.\n\nThe agents learn and get better over time: An expansion spike in February changes how March gets interpreted. When an operator flags that a signal was noise, that becomes a permanent lesson the agent carries forward.\n\nThis whole agent fleet costs less than $5 a day.\n\nThe question isn't anymore whether AI agents can do analytical work. It's what human-in-the-loop supervision looks like when you have 15 of them running simultaneously.\n\nThat's what we're figuring out now. And I think it's one of the most important operational questions in SaaS for the next two years.",
+    "channel": "linkedin",
+    "author_handle": "krabkin"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/krabkin_ceo-clarity-100-days-20260501b",
+    "posted_at": "2026-05-01T00:00:00Z",
+    "text": "I've spent most of my career in revenue and operations.\n\nI know how to run a pipeline review, structure a go-to-market motion, and hold a team accountable to a number.\n\nWhat I underestimated is how much of the CEO job is about clarity.\n\nI've never made ambiguity someone else's problem, but now all ambiguity finds it's way to me. When you're the CEO, ambiguity is always yours to resolve first.\n\nEvery team and decision traces back to: Does everyone understand what we're optimizing for and why?\n\nA few things that have sharpened my thinking in the last 100 days:\n\nThe highest-leverage thing I do is set context, not strategy. Strategy is only useful if the people executing it understand the reasoning behind it. I spend more time now on the \"why\" than I ever expected.\n\nEmpowering people isn't passive. It requires active clarity. You can't just say \"I trust my team\" and disappear. You have to constantly make sure they have the context, the resources, and the air cover to actually do their best work. You also have to repeat it alot so it sinks in and permeates mindshare.\n\nI'm lucky to be doing this learning across an incredible team. As CEO spending time going across the org you constantly get to learn skills, new ways of thinking, and perspective from your interactions with a variety of thought partners. I couldn't ask for a better team from my VPs all the way down to the ICs who have taught me so much and the ability to trust them so I can fully focus is something I'm genuinely grateful for.\n\n100 days and a lot learned... still even more to learn.",
+    "channel": "linkedin",
+    "author_handle": "krabkin"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/krabkin_roadmap-jira-narrative-20260424",
+    "posted_at": "2026-04-24T00:00:00Z",
+    "text": "I got the same Slack message three times in one week from three different orgs.\n\n\"Hey, is the roadmap up to date?\"\n\nIt wasn't and really it's never fully up-to-date.\n\nHere's the cycle I've watched play out at every product org I've been part of:\n\nA PM spends hours updating a spreadsheet and they present it in a meeting. Leadership asks follow-up questions and the PM has to do another round of manual digging, by the time it's \"done,\" it's already stale.\n\nIt's the worst kind of work because it feels productive and yet adds zero customer value.\n\nSo our PandaDoc BizOps and product leadership team decided to actually fix it. We built an internal tool that pulls directly from Jira and automatically generates a living, narrative view of what's shipping and why. Don't worry, this isn't another dashboard or \"pretty\" spreadsheet, this is an actual narrative that combines real Jira data with our product strategy so anyone from our leadership to our customer-facing reps sees the same source of truth.\n\nThe first time we used it in an exec review, I was sold.\n\nNobody asked \"is this current?\", as the answer was obviously yes. The conversation went straight to strategy and tradeoffs, which is exactly where our time should go.\n\nThis is one of the most underrated applications of AI inside a product org. Don't replace your PMs, eliminate the coordination tax so they can spend more time actually shaping the product. If your PMs are spending hours a week maintaining a roadmap instead of building one, that's worth fixing.",
+    "channel": "linkedin",
+    "author_handle": "krabkin"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/krabkin_bdr-ai-queues-20260417",
+    "posted_at": "2026-04-17T00:00:00Z",
+    "text": "We're running an experiment right now that I think every sales leader should steal.\n\nWe took one BDR and split his daily outbound into two AI-powered queues. Ten accounts each, head-to-head, with the same volume, using the same rep, and of course over the same time period.\n\nQueue A is intent-based. Every morning it surfaces the 10 highest-scoring untouched accounts from our AEs' books, with companies showing buying signals right now. Each account gets an AI-generated briefing: why now, who to reach, prior PandaDoc history, and a ready-to-use talk track.\n\nQueue B is our own lookalike engine. It looks at every deal we closed in the last 14 days and finds companies that match those winners on industry, size, geo, and buyer profile. Our AI scores each candidate, selects the top targets, and generates personalized outreach grounded in the source deal's actual use case and pain points.\n\nWe're testing intent vs. pattern matching. \"Who's in-market right now?\" vs. \"Who looks like the companies we just won?\"\n\nWhat I love about this is that it removes our opinions from the equation entirely. Instead of debating which prioritization model is better in a meeting, we're measuring it. The funnel is fully instrumented: accounts surfaced, briefings opened, outreach sent, replies, meetings booked. Whatever wins, we will scale to the rest of the team.\n\nSales orgs today are still arguing about account prioritization in a spreadsheet; we're letting two AI engines compete for it.",
+    "channel": "linkedin",
+    "author_handle": "krabkin"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/titobohrt_intent-data-debate-20260501a",
+    "posted_at": "2026-05-01T00:00:00Z",
+    "text": "Dear CMO / VP of Marketing,\nThis 'intent data' and 'signals' debate is ridiculous. We've had signals and intent data to a personal level (RB2B and others) for 18+ months....\n\nSo think of the last 5 times a vendor reached out to you at the PERFECT time, just as you were about to be in market for a product...\n\nNow call your fellow Marketing Lea.... wait. Has that NEVER happened to you?\n\nAre you telling me that despite all these signals and intent and... it has NEVER happened?.... So being on the other side of this \"purchase\", you're telling me the 'intent' and 'signals' all those vendors have bought didn't work!?!?!\n\nso, what makes you believe that if you invest in those tools, they'll work for you?\n\nJust food for thought.\n\nPS. Top SDRs are now 6x out-performing average SDRs... and it's nothing to do with intent.",
+    "channel": "linkedin",
+    "author_handle": "titobohrt"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/titobohrt_sdr-ramp-4-weeks-20260501b",
+    "posted_at": "2026-05-01T00:00:00Z",
+    "text": "AI is changing the game of high quality SDRs if you know how to leverage it. We have reduced ramp from 10 to 4 weeks for SDRs! Here's the data.\n\nWe usually promise ~18 meetings set and ~10 meetings held in the first quarter as we figure out message market fit. Here's the last 2 clients we launched.\n\n4 months in. 43 Meetings set, 29 Held (+5 pending). We'll land at 33 Held, on a quota of 12 Held... thats 275% of quota.\n\n2 months in. 21 Meetings set, 12 Held (+7 pending). We'll land at ~18 held, on a quota of 5 Held... thats 360% of quota.\n\nMy teams are KILLING IT. Perhaps I have to promise more and tell clients we will ramp in 4 weeks every time.\n\nPerhaps I have to promise each SDR can get 15 Meetings set and 12 Held meetings every month... but that's never been the bottleneck to our clients success...\n\nIs it worth it to promise more and risk a client not hitting the numbers? Or do I continue to underpromise and over-deliver EVERY TIME.\n\nOutside of SDR Ramp, Account targeting / scoring, Signals, what are other companies using AI for that is really increasing PipeGen Success?",
+    "channel": "linkedin",
+    "author_handle": "titobohrt"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/titobohrt_ai-enabled-sdr-20260501c",
+    "posted_at": "2026-05-01T00:00:00Z",
+    "text": "For a moment I though \"AI will really hurt SDRs\".... then I had dinner with a well known DemandGen genius, and I couldn't stop laughing.\n\nHe made the best points for why SDRs are safe and CMOs are ruined.\n- The game is relative, not absolute... companies still need to build pipeline. Agreed.\n\n- Website traffic is down 80% because no one 'googles' things. They AI them. Agree.\n\n- webinars attendance or and gated content are gone these days, prospects refuse to engage, so marketing can't generate leads... Agree!\n\n- events are what's working best but you need people there walking the floor, and a leader organizing strategy. The sales reps don't want to hustle, and demandgen leaders aren't working the booth... I've seen it. Agree.\n\n- email marketing is so dead. Cold email blasters have destroyed the inbox, and the reply rates are cut in half every year. We're at under 1% for most \"spray and prayers\"... and by 2027 it's down to under 0.4%. Agreeeee.\n\n- 2024 & 2025 were the year of upsell / cross sell and working your network. That's been burned. Plus most buyers are choosing to \"build in house with AI\" rather than buy (they don't realize that'll fail)... so few are actively in buying cycle. AGREE!\n\n- AI search has been hot, but no one can see who's searching and capture any value. Attribution is dead. The few AI companies with brand and clear demand are skyrocketing, rest have flat revenues or dying... AGREEEEEE!!!\n\nSo what gets us out of this mess?!?!\n\nThe AI ENABLED SDR. Yup. A human, who had access to infinite power through Claude code being connected to systems, and the grit to work hard and generate pipeline.\n\nNOT the GTME that's afraid to make calls. No.\n\nAn SDR who uses CLAUDE to\n- develop his close lost revival strategy\n- get signals and leads flow into sequences\n- analyze his automatically and get feedback\n- research the he'll out of accounts so he can talk to you with CONTEXT and relevancy.\n\nThis SDR also humanizes his outreach...\n- Leaves voicemails and tracks success rate\n- sends clear phone-recorded videos to prove he is not AI.\n- replies INSANELY fast to messages and is funny / sends many short messages rather than one long text / linkedin.\n\nYou think Enteprise AEs have time to do this?\n\nYou think Demandgen or GTMEs will start making calls?! Are you getting on the phone?\n\nSo let's be honest, the well trained, AI enabled, hustling SDR is now a $200K employee.\n\nThe other option is to sit and wait for inbound leads to come, and that doesn't build $1B companies.\n\nLearned something from this? Tag a friend. Let's celebrate Sales Development.",
+    "channel": "linkedin",
+    "author_handle": "titobohrt"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/titobohrt_kpis-cadence-20260408a",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "SDR Managers: You need to be obsessed with those weekly trending KPIs.\n\nDirectors: Your focus belongs on the monthly trajectory.\n\nCFO: They're looking at the quarterly big picture.\n\nIf you want to win, you HAVE to master the art of managing the business at this cadence. Alignment is everything.",
+    "channel": "linkedin",
+    "author_handle": "titobohrt"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/titobohrt_ai-aes-disrupt-20260408b",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "Unpopular opinion: AI Account Executives are going to disrupt the market way faster than AI SDRs.\n\nHere's why: Prospects actually prefer interacting with an AI AE over a human one, but they absolutely can't stand AI SDRs.\n\nThe future of sales is shifting. Are you ready to adapt or will you get left behind?",
+    "channel": "linkedin",
+    "author_handle": "titobohrt"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/titobohrt_role-play-training-20260408c",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "Yup, I still train my own SDRs once a week. Today we role played and I was the SDR. Nico joined us a few weeks ago, ramping fast, learning our process quickly.\n\nSaleadev is fun if you do it well and if your company culture is great. Get that wrong and your SDR team productivity tanks.\n\nI'll be presenting tomorrow in person in NYC. I also do 1 webinar / podcast per month. Comment below if you want to learn more from me. I have a ton of free content",
+    "channel": "linkedin",
+    "author_handle": "titobohrt"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_sia-webinar-staffing-20260507a",
+    "posted_at": "2026-05-07T00:00:00Z",
+    "text": "AI is reshaping how staffing agencies screen, engage, and place candidates. However, many firms are still navigating where it delivers real value, how to measure impact, and how to scale beyond isolated use cases.\n\nIn this session, sponsored Asendia AI, Rihab L., Justin Clarke, Mauricio Sion and Brian Wallins will share how staffing leaders are actively applying AI in their organizations. Join us for a practical, forward-looking discussion on:\n\nThe business goals and operational pain points shaping AI adoption in staffing today\n\nWhy iterative experimentation outperforms plug-and-play solutions, and how to replicate top recruiter behaviors at scale\n\nHow data and intelligence platforms are used to measure ROI before and after AI implementation\n\nWhat it takes to execute effective multi-channel, multilingual candidate engagement systems that continuously improve over time\n\nDesigned for staffing leaders ready to move beyond pilots, this session provides a clear, experience-backed framework for operationalizing AI and scaling impact across the business. Register today >> https://lnkd.in/gN-JxK4A",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_sia-cohost-20260507b",
+    "posted_at": "2026-05-07T00:00:00Z",
+    "text": "AI tools in staffing are everywhere. Firms running them at scale, with measurable results, are not!\n\nI'm co-hosting a webinar with SIA to bring two of our partners on stage, staffing leaders using Asendia AI globally to transform their operations. I'll be joined by Brian Wallins, along with our friends:\n\nMauricio Sion, Founder and CEO of SGF Global \u2014 a global staffing firm operating across the US and Latin America, scaling multilingual candidate engagement with Asendia.\n\nJustin Clarke Founder and CEO of F Staff \u2014 25+ years building one of the most successful driver staffing operations in the country, now transforming the business with agentic AI.\n\nWe'll talk about what's actually working, past the hype, past the pilots.\nThe conversation covers the real pain points driving AI adoption, why iterative experimentation beats plug-and-play tools, how to measure ROI before and after AI, and what it takes to run multilingual, multi-channel engagement that keeps improving.\n\nIf you're a staffing leader ready to move past pilots, this one's for you. Register here: http://bit.ly/42n7Qtc",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_sf-investors-women-20260502",
+    "posted_at": "2026-05-02T00:00:00Z",
+    "text": "Ever since I moved to SF, I've met A LOT of investors, but the deepest connections have mostly been with women.\n\nThe approach is just different, less about the deal, more about the person. More relational, more patient, more curious. It's made the difference between knowing a lot of people and actually building real friendships here.\nMaria is a perfect example of that! She put together a wine tasting this week with Carmen (also an amazing investor), a small group of founders and investors, easy conversations, over a fun wine tasting experience!\n\nMeeting Carmen for the first time felt the exact same way. Warm, sharp and generous. I rarely enjoy large gatherings because it usually feels very transactional, but this one was very different, very intimate, meant with some incredibly smart founders like: Kevin, Matineh, Otso and Isaac. Looking forward to meeting again soon!",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_women-staffing-industry-20260501",
+    "posted_at": "2026-05-01T00:00:00Z",
+    "text": "Every time we exhibit at a staffing conference, I look around the AI booths and rarely see another female founder. Then I look at the rest of the room, and it's full of women who built this industry into what it is!\n\nAgency CEOs. Founders. Association presidents. Operators who've spent decades shaping how staffing actually works.\n\nBefore I started building in this industry, I didn't fully understand who actually runs it. The first time I sat in a room of agency CEOs and realized many of them were women, women who had bought businesses, built them, expanded across countries and decades, I remember thinking: I'm in the right place.\n\nThat feeling hasn't gone away. Every event we exhibit at, every customer call I take, every conversation with a partner, there's another woman who's been strongly building here.\n\nThe AI chapter of this industry is being written right now, and it's being written alongside women who've already shown what's possible!\n\nShoutout to a few of the women whose roles have shaped this industry into what it is:\nAlejandra Martinez Franco, Ursula William",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_asendia-product-launch-20260424a",
+    "posted_at": "2026-04-24T00:00:00Z",
+    "text": "Asendia AI clones your best recruiters into AI agents that match, screen, and submit candidates 10x faster.\n\nRecruiting is still mostly manual work under time pressure. A new role comes in and a recruiter has to comb through a database of thousands of candidates, call the promising ones, write up summaries, and send them to a hiring manager, hopefully before a competitor does. Staffing agencies win or lose deals on how fast they can submit. In-house teams sit on huge candidate databases they've already paid to build, but never have time to actually use. Good candidates get ignored, roles stay open for months, and recruiters burn out doing work that looks a lot like data entry.\n\nAsendia gives every team an AI clone of their best recruiter. Our agents read new job reqs, search the team's own candidate database first, look at inbound applicants in real time and reach out to candidates the way real recruiters do, over phone, SMS, and WhatsApp, across custom multi-channel workflows each team can configure.\n\nAsendia's agents run screening conversations and hand over a ranked shortlist with written submittals. Because each agent is cloned from a team's top recruiters \u2014 their tone, their questions, what they care about \u2014 the output feels like it came from the team. Human recruiters get their time back for the parts of the job that actually need judgment: closing candidates, working with new clients, advising hiring managers, and building the relationships that bring in the next requisition.\n\nCongrats on the launch, Rihab L. and Badis Zormati!",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_asendia-product-launch-20260424b",
+    "posted_at": "2026-04-24T00:00:00Z",
+    "text": "Asendia AI clones your best recruiters into AI agents that match, screen, and submit candidates 10x faster.\n\nRecruiting is still mostly manual work under time pressure. A new role comes in, and a recruiter has to comb through a database of thousands of candidates, call the promising ones, write up summaries, and send them to a hiring manager, often before a competitor does. Staffing agencies win or lose deals on how fast they can submit. In-house teams sit on huge candidate databases they've already paid to build, but never have time to actually use. Good candidates get ignored, roles stay open for months, and recruiters burn out doing work that looks a lot like data entry.\n\nAsendia gives every team an AI version of their best recruiter. Our agents read new job reqs, search the team's own candidate database first, and reach out to candidates the way real recruiters do \u2014 over phone, SMS, and WhatsApp, across custom multi-channel workflows each team can configure. They run screening conversations and hand over a ranked shortlist with written submittals. Because each agent is cloned from a team's top recruiters \u2014 their tone, their questions, what they care about \u2014 the output feels like it came from the team, not a generic tool. Human recruiters get their time back for the parts of the job that actually need judgment: closing candidates, advising hiring managers, and building the relationships that bring in the next requisition.",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/rihabl_asendia-hiring-20260424c",
+    "posted_at": "2026-04-24T00:00:00Z",
+    "text": "Asendia AI is growing \u2014 and this desk belongs to our newest teammate at Asendia AI! Anything we should add to our Welcome Package?\n\nA belief I keep coming back to: the next generation of great companies won't be built by bigger teams. They'll be built by smaller ones, leaner, sharper, and entirely founder-minded.\n\nThat's the bet we're making at Asendia.\nWe're an agent-driven company. AI does the heavy lifting, and that changes what a team needs to look like. We don't need employees who wait for direction.\n\nWe need operators who think like owners, people who see problems, make the call, and ship. Every person on this team moves the company forward. No passengers.\nSo when we add a desk, it's not just a hire.\n\nIt's a founding member of whatever we become next.\n\nAnd the mission is worth that bar. Hiring today is slow, biased, and broken, disconnected from what actually makes people great. We're rebuilding it from the ground up with AI that understands people, not keywords.\n\nIf \"ambitious and hungry\" undersells how you think about your career, we should talk.\n\nDMs are open.\n\nAscendia jobs: https://www.ycombinator.com/companies/asendia-ai/jobs",
+    "channel": "linkedin",
+    "author_handle": "rihabl"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_openwork-enterprise-20260508",
+    "posted_at": "2026-05-08T00:00:00Z",
+    "text": "Most AI tools are still built for technical teams.\n\nBut the biggest opportunity in enterprise AI isn't just helping engineers write code \u2014 it's helping the rest of the org actually get work done.\n\nAt OpenWork, we're building the self-hostable alternative to Claude Cowork.\nOpenWork gives enterprises two things:\n\nA desktop app for non-technical users that feels like chat, but can actually take action\nA cloud management layer for IT teams to configure the skills, MCPs, agents, and model providers deployed across the org\n\nThat means your team can do more than ask questions. They can automate tasks, operate workflows, and use AI in ways that are actually useful day to day.\n\nWhy this matters:\nMost enterprise AI platforms come with ecosystem lock-in.\nThat affects pricing, limits customization, and makes compliance harder than it should be.\n\nOpenWork flips that model:\nOpen source and self-hostable\nWorks with your preferred LLM stack\nBuilt to be configured at scale across your org\nDesigned for enterprise compliance and control\n\nUsers download the app once, sign into their org, and get provisioned with the tools and providers their company approves.\n\nWe think the next wave of AI adoption won't come from better demos.\n\nIt'll come from making AI operational across the whole company.\n\nIf you're thinking about how to deploy AI workflows beyond engineering \u2014 this is for you.\n\nLearn more below.\n\nWe're hiring front-end and full-stack engineers. DM or hit me up with your best one-liner with a connection request.\n\nYC said to do things that don't scale.\n\nI just had a kid and she's already testing OpenWork.\n\nCurrent growth rate: 1 new user every 9 months.",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_shaders-pricing-20260408a",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "Experimenting with shaders on our pricing page.",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_litellm-azure-20260408b",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "Wether you use LiteLLM, Azure, ChatGPT, OpenWork works for you.\n\nHere's how you can make OpenWork work with any LLM provider:",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_why-openwork-20260408c",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "Why would I use OpenWork instead of ChatGPT?\n\na) Because people care about building a system that lasts.\nb) People want more than conversations - they want action.\n\nOk ok, that sounds a bit convoluted, so what do I mean by that?\n\nIn ChatGPT, your sessions and chats go and die. The best thing you can do is find a previous conversation and try to keep reusing it.\n\nWith OpenWork, every chat you have builds your system. Files are created on *your* computer or any other platform you wish (like Notion).\n\nLittle by little, you build a real little digital empire. A system that knows you best, private and without lock-ins. If OpenWork disappeared tomorrow, you'd still have the output of what you built. Because in OpenWork it's not about the conversations, it's about the system that gets built from these conversations.\n\nWhen it comes to action, what do I mean by that?\n\nWell, this post you're seeing now, I didn't upload it myself. I just put it in a folder and told OpenWork to open LinkedIn every week and upload it itself.\n\nThese two things make OpenWork different from your run-of-the-mill chat.\n\nThat's not all there is to it though, but I'll get to that in a future post.",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_openwork-share-20260408d",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "Introducing OpenWork Share\n\nA dead-simple way to share skills online.\n\nFree. Simple. No signup needed.",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_yc-rejection-20260408e",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "I got rejected by YC 10 times before getting in.\n\nBut here's the thing: there's no reason to glorify rejection.\n\nContrary to Silicon Valley belief, rejection is rarely a sign of progress.\n\nThink about how evolution works. Evolution makes progress through mostly random mutations.\n\nGenes with dangerous traits die out. They get rejected.\n\nAnd over time, the genes that survive are the ones that are more useful. That's how you eventually get incredibly complex organisms that seem shaped by rejection.\n\nSo yes, rejection can lead to progress.\n\nBut it does so over gigantic timeframes. It's a terrible way to make progress from a human perspective. You don't have millions of years.\n\nHumans have something evolution doesn't: creativity.\n\nHumans can design with intention. We can do in a single lifetime what nature would never do in billions of years.\n\nThe goal is not to fail. The goal is to make progress.\n\nFailure is just one item in your toolbox that you use to make progress. It does not, by itself, guarantee progress.\n\nIf you don't get that, I wish you well, but you have a hard road in front of you.",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_openwork-look-20260408f",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "openwork got a new look",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_yc-p26-announcement-20260408g",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "I'm happy to share that openwork (YC P26) is now part of YC.\n\nOpenWork is the open-source alternative to Claude Cowork.\n\nWe help organizations ship fully customized agent setups, with the speed teams need and the guardrails businesses require.\n\nOpenWork makes it easy to connect to any LLM provider you already use, then package those capabilities into an accessible chat experience for your entire company.\n\nWhether you're adding new AI headcount or empowering your existing team, OpenWork helps people spend more time on what they do best.",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/benshafi_landing-page-20260408h",
+    "posted_at": "2026-04-08T00:00:00Z",
+    "text": "New openwork landing page!",
+    "channel": "linkedin",
+    "author_handle": "benshafi"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/marialin-games_cozy-farming-launch-20260506",
+    "posted_at": "2026-05-06T00:00:00Z",
+    "text": "After 14 months solo dev, my cozy farming game finally launched on Steam. Inspired by Stardew Valley + Animal Crossing \u2014 slow-paced, no combat, just vibes. First 48 hours: 412 wishlists, 28 sales, average review 4.6/5. Two reviewers said the cat NPC made them cry. Worth every late night. Now back to bug-fixing the watering can collision detection.",
+    "channel": "linkedin",
+    "author_handle": "marialin-games"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/marialin-games_hiring-pixel-artist-20260502",
+    "posted_at": "2026-05-02T00:00:00Z",
+    "text": "Hiring my first contractor \u2014 looking for a pixel artist who can do 32x32 character sprites with a soft pastel palette. The game has 11 villager NPCs and I've been doing all the art myself but I want to add seasonal outfit variants and that's a hole I'd love to fill. Part-time, project-based. Comment if interested.",
+    "channel": "linkedin",
+    "author_handle": "marialin-games"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/marialin-games_steam-wishlists-20260425",
+    "posted_at": "2026-04-25T00:00:00Z",
+    "text": "Hit 1000 Steam wishlists today! Tiny milestone but it feels huge. Two TikToks of the chicken-feeding mechanic went moderately viral and pushed wishlists from 200 to 1000 in a weekend. Reminded me that for indies the marketing motion IS the game design \u2014 what looks satisfying in 7 seconds matters. Still iterating on the chicken animation.",
+    "channel": "linkedin",
+    "author_handle": "marialin-games"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/doug-halverson-realtor_open-house-saturday-20260507",
+    "posted_at": "2026-05-07T00:00:00Z",
+    "text": "Open house this Saturday! 4-bed colonial in Edina, fully renovated kitchen, finished basement, walking distance to the lake path. Listed at $675k, motivated sellers. DM me for the full listing or stop by between 1-3pm. Coffee and cookies provided.",
+    "channel": "linkedin",
+    "author_handle": "doug-halverson-realtor"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/doug-halverson-realtor_market-update-20260503",
+    "posted_at": "2026-05-03T00:00:00Z",
+    "text": "Twin Cities housing market April 2026 update: median sale price up 4.1% YoY, days-on-market down to 19 (was 26 last April). Inventory still tight at 1.7 months supply but starting to loosen as more sellers list ahead of summer. If you've been waiting for the market to cool, the cooling is happening \u2014 but slowly. Best buyers right now are pre-approved with 20% down ready to move fast on the right house.",
+    "channel": "linkedin",
+    "author_handle": "doug-halverson-realtor"
+  },
+  {
+    "url": "https://www.linkedin.com/posts/doug-halverson-realtor_clients-closed-20260428",
+    "posted_at": "2026-04-28T00:00:00Z",
+    "text": "Closed on the Larson family's first home today! Three years of saving, two failed bids, and one perfect house in St. Louis Park. Watching them get the keys made my whole week. This is why I do this \u2014 helping families find the place where they'll make memories. Welcome to the neighborhood, Larsons!",
+    "channel": "linkedin",
+    "author_handle": "doug-halverson-realtor"
+  }
+]

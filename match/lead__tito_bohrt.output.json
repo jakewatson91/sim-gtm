@@ -1,0 +1,9 @@
+{
+  "confidence": "high",
+  "quoted_signal": "We have reduced ramp from 10 to 4 weeks for SDRs!",
+  "pitched_capabilities": ["Agent block", "Mothership", "Scheduled Tasks"],
+  "candidate_slugs_referenced": ["docs-sim-ai-blocks-agent", "blog-mothership", "docs-sim-ai-mothership-tasks"],
+  "pitch_subject": "Cut SDR ramp-up time even further",
+  "pitch_body": "Reducing ramp from 10 to 4 weeks for SDRs is impressive! With Sim's Agent block, you can seamlessly integrate AI tools into your workflows, while Mothership orchestrates your agents for real-time engagement. Plus, Scheduled Tasks automate follow-ups, keeping pipeline momentum strong. Let’s explore how to enhance your SDR processes with Sim's capabilities and get your team even sharper in less time.",
+  "rationale_for_us": "Tito is focused on optimizing SDR performance with AI; Sim's architecture fits perfectly into that vision."
+}
